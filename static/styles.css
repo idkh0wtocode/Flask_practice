@@ -1,0 +1,72 @@
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(216, 219, 171);
+}
+
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.content h1 {
+  color: #1568bb;
+}
+.content h4 {
+  color: #555;
+}
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.content table th,
+.content table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+.content table th {
+  background-color: #3498db;
+  color: white;
+}
+.content table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.content table tr:hover {
+  background-color: #f1f1f1;
+}
+.content a {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 20px;
+  border-radius: 20px;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+.content a:hover {
+  background-color: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+}
+.content input {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: calc(100% - 22px);
+  box-sizing: border-box;
+}
+.content #btn_add {
+  background-color: #2ecc71;
+  color: #fff;
+  cursor: pointer;
+}
+.content #btn_add:hover {
+  background-color: rgb(36.616, 162.384, 89.948);
+}/*# sourceMappingURL=styles.css.map */

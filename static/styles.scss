@@ -1,0 +1,94 @@
+// Coloir variables
+
+$primary-color: #3498db;
+$primary-hover-color: darken($primary-color, 10%);
+$success-color: #2ecc71;
+$success-hover-color: darken($success-color, 10%);
+$title-color: #1568bb;
+$bg-color: rgb(216, 219, 171);
+
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: $bg-color;
+}
+
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  h1 {
+    color: $title-color;
+  }
+
+  h4 {
+    color: #555;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: $primary-color;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+  }
+
+  a {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 20px;
+
+    border-radius: 20px;
+    background-color: $primary-color;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $primary-hover-color;
+    }
+  }
+
+  input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: calc(100% - 22px);
+    box-sizing: border-box;
+  }
+
+  #btn_add {
+    background-color: $success-color;
+    color: #fff;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $success-hover-color;
+    }
+  }
+}
